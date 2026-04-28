@@ -1,0 +1,7 @@
+MODEL RESULTS
+==================================================
+Model                      MAE        R²
+Numbers Only          0.1332    0.6578
+Image Only            0.0253    0.9807
+Combined              0.0283    0.9761
+Linear baseline       0.1720    0.5060

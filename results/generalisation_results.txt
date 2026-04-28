@@ -1,0 +1,7 @@
+GENERALISATION TEST RESULTS
+=======================================================
+Random split:       MAE=0.3102  R²=-1.0192
+Indoor to Outdoor:  MAE=0.2391  R2=-1.0833
+Outdoor to Indoor:  MAE=0.4531  R2=-1.7437
+Generalisation gap (indoor to outdoor): +0.0640
+Generalisation gap (outdoor to indoor): +0.7245

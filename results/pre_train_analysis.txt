@@ -1,0 +1,45 @@
+DATASET SUMMARY
+============================================================
+
+Phase1 (stationary)
+  Samples     : 3588 (~2.0 min)
+  Useful      : 2961 (83%)
+  at_zero     : 17.3%  at_one: 0.2%
+  Label       : mean=0.672  std=0.362
+  Right-left U: +0.594  (left=0.162 right=0.756)
+
+Phase2 (indoor driving)
+  Samples     : 11954 (~6.6 min)
+  Useful      : 9438 (79%)
+  at_zero     : 21.0%  at_one: 0.0%
+  Label       : mean=0.387  std=0.309
+  Right-left U: +0.411  (left=0.026 right=0.437)
+
+Phase3 (outdoor driving)
+  Samples     : 19774 (~11.0 min)
+  Useful      : 13197 (67%)
+  at_zero     : 33.2%  at_one: 0.0%
+  Label       : mean=0.196  std=0.216
+  Right-left U: +0.221  (left=0.105 right=0.326)
+
+TOTAL: 35316 samples
+
+LINEAR BASELINE (no image)
+============================================================
+Overall MAE : 0.172
+Overall R²  : 0.506
+
+Coefficients:
+  pan            : +0.378
+  tilt           : -0.089
+  linear_vel     : -0.994
+  angular_vel    : -0.009
+  intercept      : +0.478
+
+Per-session R²:
+  Phase1 (stationary): R²=0.086  n=722
+  Phase2 (indoor driving): R²=0.446  n=2402
+  Phase3 (outdoor driving): R²=0.355  n=3940
+
+Figures saved to figures/
+Done.

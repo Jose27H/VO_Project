@@ -1,0 +1,12 @@
+PRETRAINED MODEL RESULTS
+============================================================
+Train: Phase1 + Phase2 (indoor)
+Test:  Phase3 (outdoor - never seen)
+
+Pretrained indoor->outdoor:  MAE=0.2108  R2=-0.5923
+From scratch indoor->outdoor: MAE=0.2391  R2=-1.0833
+From scratch random split:   MAE=0.0253  R2=0.9807
+Linear baseline:             MAE=0.1720  R2=0.5060
+
+Improvement vs from-scratch: +0.4910 R2 points
+Improvement vs linear:       -1.0983 R2 points
