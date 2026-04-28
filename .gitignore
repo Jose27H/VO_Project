@@ -1,0 +1,23 @@
+# Ignore image files
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.bmp
+*.tiff
+*.tif
+*.webp
+*.svg
+
+# Ignore figures directory (contains generated images)
+figures/
+
+# Ignore model files
+*.pt
+*.pth
+*.h5
+*.pkl
+*.pickle
+
+# Ignore results directory (contains trained models and outputs)
+results/
